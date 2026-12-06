@@ -1,13 +1,19 @@
-# Starboard Ports All
+# Starboard Ports All — experimental ARMhf-visible catalog
 
-A small custom **PortMasterV3 source descriptor** that exposes the complete upstream [PortMaster-New](https://github.com/PortsMaster/PortMaster-New) catalog to Starboard Android. It references the official latest release `ports.json` directly, so new and updated entries appear whenever Starboard refreshes its sources. No daily workflow or duplicate game archive hosting is required.
+This repository publishes a custom `PortMasterV3` catalog for [Starboard Android](https://github.com/get-starboard/starboard), built from **all** entries in [PortMaster-New](https://github.com/PortsMaster/PortMaster-New).
 
 ## Add to Starboard
 
-Paste this URL into **Sources → Add source**:
+In **Settings → Sources → Add source**, paste:
 
 `https://raw.githubusercontent.com/ammon1999/starboard-ports-all/main/source.json`
 
-The `source.json` descriptor uses a unique `pmall` prefix and the upstream `PortMasterV3` index. Game downloads are hosted by PortMaster, not this repository.
+The [source.json](source.json) points at the generated [ports.json](ports.json). This index is updated daily and can also be regenerated manually from [Actions](../../actions/workflows/refresh-catalog.yml).
 
-**Compatibility warning:** Catalog membership does not guarantee game support. Super Meat Boy's official PortMaster port has `arch: ["armhf"]`; Starboard on Android ARM64 may hide it or fail to launch it. Connecting this source does not bypass CPU architecture/runtime filters.
+## Display-only experiment
+
+The official PortMaster-New index is converted into the `PortMasterV3` list format expected by third-party Starboard sources. All 1537 entries were included in the initial generation. For games that declare `armhf` but not `aarch64`, the catalog metadata lists **both** architectures, which may let the games appear in Starboard's ARM64 catalog.
+
+This DOES NOT turn ARMhf executables into ARM64. **Super Meat Boy still contains a 32-bit ARM port**, and even if Starboard displays and installs it, it may not run.
+
+Game archives are downloaded from the original PortMaster GitHub releases. No proprietary game data is hosted here. Custom source compatibility in Starboard is experimental.
