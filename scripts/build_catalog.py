@@ -1,55 +1,68 @@
 #!/usr/bin/env python3
-"""Build a test catalog that makes ARMhf-only ports visible to ARM64 catalog filters.
+"""Build a PortMasterV3-style list for an experimental Starboard source.
 
-This does NOT convert the executables to ARM64 or make them runnable on Starboard.
-The original architecture is retained in each game's metadata.
+Official PortMaster-New uses a {'ports': {name: port}, 'utils': {...}} object.
+Starboard's custom PortMasterV3 sources use a list of entries with download_url.
+ARMhf entries receive an additional *catalog-only* aarch64 marker.
+This does not convert 32-bit executables or make them runnable.
 """
 import json
-import os
-import pathlib
-import urllib.request
+from pathlib import Path
+from urllib.request import Request, urlopen
 
 API = "https://api.github.com/repos/PortsMaster/PortMaster-New/releases/latest"
-OUTPUT = pathlib.Path("ports.json")
 HEADERS = {"User-Agent": "starboard-ports-all-indexer", "Accept": "application/vnd.github+json"}
 
 def fetch_json(url):
-    req = urllib.request.Request(url, headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=120) as response:
+    with urlopen(Request(url, headers=HEADERS), timeout=120) as response:
         return json.load(response)
 
 def main():
     release = fetch_json(API)
     asset = next((a for a in release["assets"] if a["name"] == "ports.json"), None)
     if not asset:
-        raise RuntimeError("The latest PortMaster-New release does not contain ports.json")
-    data = fetch_json(asset["browser_download_url"])
-    if not isinstance(data, list):
-        raise ValueError("Unexpected PortMaster ports.json format: expected an array")
-    modified = 0
-    meat_boy_found = False
-    for port in data:
-        if not isinstance(port, dict):
+        raise RuntimeError("Official release has no ports.json")
+    original = fetch_json(asset["browser_download_url"])
+    if not isinstance(original, dict) or not isinstance(original.get("ports"), dict):
+        raise ValueError(f"Unexpected PortMaster-New format: {type(original).__name__}")
+    result = []
+    armhf_count = 0
+    for filename, original_entry in original["ports"].items():
+        if not isinstance(original_entry, dict):
             continue
-        name = str(port.get("name", "")).lower()
-        if name == "supermeatboy.zip":
-            meat_boy_found = True
-        attr = port.get("attr")
-        if not isinstance(attr, dict):
-            continue
+        entry = dict(original_entry)
+        entry["name"] = entry.get("name") or filename
+        attr = dict(entry.get("attr") or {})
         arch = attr.get("arch") or []
         if isinstance(arch, str):
             arch = [arch]
         if "armhf" in arch and "aarch64" not in arch:
-            # DISPLAY-ONLY EXPERIMENT: this flag is not an executable conversion.
+            # Marker changes catalog visibility only.
             attr["arch"] = list(arch) + ["aarch64"]
-            modified += 1
-    if not meat_boy_found:
-        raise RuntimeError("Super Meat Boy missing from upstream index; not overwriting local catalog")
-    OUTPUT.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Copied {len(data)} PortMaster entries from release {release['tag_name']}")
-    print(f"Added experimental aarch64 catalog marker to {modified} armhf-only entries")
-    assert any(p.get("name", "").lower() == "supermeatboy.zip" and "aarch64" in p.get("attr", {}).get("arch", []) for p in data)
+            armhf_count += 1
+        entry["attr"] = attr
+        old_source = entry.get("source") or {}
+        entry["source"] = {
+            "screenshot_url": None,
+            "readme_url": None,
+            "download_url": old_source.get("url"),
+            "date_updated": old_source.get("date_updated"),
+            "first_seen": old_source.get("date_added"),
+            "md5": old_source.get("md5"),
+            "size": old_source.get("size"),
+        }
+        if not entry["source"]["download_url"]:
+            raise ValueError(f"No upstream download URL for {filename}")
+        result.append(entry)
+    meatboy = [p for p in result if p.get("name", "").lower() == "supermeatboy.zip"]
+    if len(meatboy) != 1 or "aarch64" not in meatboy[0]["attr"].get("arch", []):
+        raise RuntimeError("Super Meat Boy metadata not found or experimental arch flag missing")
+    if len(result) < 100:
+        raise RuntimeError("Source catalog unexpectedly small")
+    Path("ports.json").write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"Generated {len(result)} entries from {release['tag_name']}")
+    print(f"Experimental armhf catalog markers: {armhf_count}")
+    print(f"Super Meat Boy catalog arch: {meatboy[0]['attr']['arch']}")
 
 if __name__ == "__main__":
     main()
