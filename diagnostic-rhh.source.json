@@ -1,0 +1,9 @@
+{
+  "prefix": "rhhtest",
+  "api": "PortMasterV3",
+  "name": "RHH Known-Good Parser Test",
+  "url": "https://raw.githubusercontent.com/ammon1999/starboard-ports-all/main/diagnostic-rhh-ports.json",
+  "last_checked": null,
+  "version": 1,
+  "data": {}
+}
