@@ -31,8 +31,13 @@ def main():
         if not isinstance(original_entry, dict):
             continue
         entry = dict(original_entry)
+        entry["items_opt"] = entry.get("items_opt") or []
         entry["name"] = entry.get("name") or filename
         attr = dict(entry.get("attr") or {})
+        attr["image"] = None
+        attr["store"] = attr.get("store") or []
+        attr["availability"] = attr.get("availability") or ""
+        attr["runtime"] = attr.get("runtime") or []
         arch = attr.get("arch") or []
         if isinstance(arch, str):
             arch = [arch]
@@ -42,9 +47,11 @@ def main():
             armhf_count += 1
         entry["attr"] = attr
         old_source = entry.get("source") or {}
+        slug = filename.removesuffix(".zip")
+        base_url = f"https://raw.githubusercontent.com/PortsMaster/PortMaster-New/main/ports/{slug}"
         entry["source"] = {
-            "screenshot_url": None,
-            "readme_url": None,
+            "screenshot_url": f"{base_url}/screenshot.png",
+            "readme_url": f"{base_url}/README.md",
             "download_url": old_source.get("url"),
             "date_updated": old_source.get("date_updated"),
             "first_seen": old_source.get("date_added"),
