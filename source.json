@@ -1,8 +1,8 @@
 {
   "prefix": "pmall",
   "api": "PortMasterV3",
-  "name": "PortMaster-New — full catalog",
-  "url": "https://github.com/PortsMaster/PortMaster-New/releases/latest/download/ports.json",
+  "name": "PortMaster-New — Experimental All Ports",
+  "url": "https://raw.githubusercontent.com/ammon1999/starboard-ports-all/main/ports.json",
   "last_checked": null,
   "version": 1,
   "data": {}
