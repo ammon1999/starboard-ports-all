@@ -1,0 +1,47 @@
+[
+  {
+    "version": 2,
+    "name": "supermeatboy.zip",
+    "items": [
+      "Super Meat Boy.sh",
+      "supermeatboy"
+    ],
+    "items_opt": [],
+    "attr": {
+      "title": "Super Meat Boy",
+      "porter": [
+        "fexofenadine"
+      ],
+      "desc": "Get ready for a wild ride with Super Meat Boy! This tough as nails platform game is the brainchild of the dynamic duo, Edmund McMillen and Tommy Refenes, also known as 'Team Meat'. Born from the success of their 2008 Flash game, 'Meat Boy', this game promises thrills, spills, and maybe a few broken controllers. Are you up for the challenge?",
+      "inst": "Let's get Super Meat Boy up and running! First, you'll need to copy the Steam version of Super Meat Boy (for Linux) game files to the ports/supermeatboy/gamedata directory. Easy peasy, right?\n\nIf you're a Windows user, don't worry, we've got you covered! Open your Steam console, and run this:\n\ndownload_depot 40800 40802 6556596646716197166 .\n\nGot the Humble version? No problemo! Just place your supermeatboy-linux-11112013-bin file in the ports/supermeatboy/gamedata directory and watch as it extracts the needed files on its first run. Now, let's get gaming!",
+      "genres": [
+        "platformer"
+      ],
+      "image": null,
+      "rtr": false,
+      "exp": false,
+      "runtime": [],
+      "reqs": [],
+      "arch": [
+        "armhf",
+        "aarch64"
+      ],
+      "desc_md": null,
+      "inst_md": null,
+      "min_glibc": "",
+      "store": [],
+      "availability": ""
+    },
+    "source": {
+      "screenshot_url": "https://raw.githubusercontent.com/PortsMaster/PortMaster-New/main/ports/supermeatboy/screenshot.png",
+      "readme_url": "https://raw.githubusercontent.com/PortsMaster/PortMaster-New/main/ports/supermeatboy/README.md",
+      "download_url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2024-05-29_0749/supermeatboy.zip",
+      "date_updated": "2024-05-29",
+      "first_seen": "2024-04-08",
+      "md5": "780d914ca38b1d54fa570e7515c97a89",
+      "size": 3189589,
+      "lifetime_downloads": 0,
+      "last_commit": ""
+    }
+  }
+]
