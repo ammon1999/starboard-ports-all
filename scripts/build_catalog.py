@@ -57,6 +57,8 @@ def main():
             "first_seen": old_source.get("date_added"),
             "md5": old_source.get("md5"),
             "size": old_source.get("size"),
+            "lifetime_downloads": 0,
+            "last_commit": "",
         }
         if not entry["source"]["download_url"]:
             raise ValueError(f"No upstream download URL for {filename}")
