@@ -1,0 +1,9 @@
+{
+  "prefix": "smbtest",
+  "api": "PortMasterV3",
+  "name": "Super Meat Boy Test",
+  "url": "https://raw.githubusercontent.com/ammon1999/starboard-ports-all/main/supermeatboy-ports.json",
+  "last_checked": null,
+  "version": 1,
+  "data": {}
+}
