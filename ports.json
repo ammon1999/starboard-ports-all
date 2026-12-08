@@ -101,8 +101,8 @@
         "date_added": "2026-12-06",
         "date_updated": "2026-12-06",
         "md5": "d5b671593825c37957ee491d14014d22",
-        "size": 378042,
         "release_id": "2026-12-06_0106",
+        "size": 378042,
         "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-06_0106/0rbe.zip"
       }
     },
@@ -9190,8 +9190,8 @@
         "date_added": "2026-12-06",
         "date_updated": "2026-12-06",
         "md5": "71e5bec72d8f5efdc2976d0cfb07ad19",
-        "size": 81139432,
         "release_id": "2026-12-06_0106",
+        "size": 81139432,
         "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-06_0106/burgert.zip"
       }
     },
@@ -19362,8 +19362,8 @@
         "date_added": "2026-12-06",
         "date_updated": "2026-12-06",
         "md5": "837268254526eb84d4653947c4303e98",
-        "size": 7710450,
         "release_id": "2026-12-06_0106",
+        "size": 7710450,
         "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-06_0106/draco.zip"
       }
     },
@@ -30519,8 +30519,8 @@
         "date_added": "2026-12-06",
         "date_updated": "2026-12-06",
         "md5": "36bc4276123c1c5af4a1495601eb71bd",
-        "size": 11591320,
         "release_id": "2026-12-06_0106",
+        "size": 11591320,
         "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-06_0106/hellocharlotte.zip"
       }
     },
@@ -32608,7 +32608,7 @@
         ],
         "desc": "Ignition Reloaded: native C++ reconstruction with smooth presentation, native controls and optional graphics effects.",
         "desc_md": null,
-        "inst": "Copy Ignition data from your Steam installation with the 3dfx Release 3 patch into ports/ignitionreloaded/gamedata. No original executable is required.",
+        "inst": "Copy your original Ignition game data into ports/ignitionreloaded/gamedata. The 3dfx Release 3 patch is optional. No original executable is required.",
         "inst_md": null,
         "genres": [
           "racing"
@@ -32627,6 +32627,11 @@
             "name": "Steam",
             "gameurl": "https://store.steampowered.com/app/577990/Ignition/",
             "developerurl": "https://store.steampowered.com/search/?developer=Unique%20Development%20Studios%20AB"
+          },
+          {
+            "name": "GOG",
+            "gameurl": "https://www.gog.com/en/game/ignition",
+            "developerurl": "https://www.gog.com/en/games?developers=unique-development-studios-ab"
           }
         ],
         "availability": "paid",
@@ -32638,11 +32643,11 @@
       },
       "source": {
         "date_added": "2026-12-06",
-        "date_updated": "2026-12-06",
-        "md5": "95b5873a5f3293eabed3e0d2a55e9e33",
-        "size": 1655924,
-        "release_id": "2026-12-06_0106",
-        "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-06_0106/ignitionreloaded.zip"
+        "date_updated": "2026-12-08",
+        "md5": "b71ccf950b100f49d9dc613904c414c3",
+        "release_id": "2026-12-08_0036",
+        "size": 1661876,
+        "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-08_0036/ignitionreloaded.zip"
       }
     },
     "iichantra_pear.zip": {
@@ -37332,8 +37337,8 @@
         "date_added": "2026-12-06",
         "date_updated": "2026-12-06",
         "md5": "522c8ce0e0a335ebe55c6d6d8e7871e8",
-        "size": 1611207,
         "release_id": "2026-12-06_0106",
+        "size": 1611207,
         "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-06_0106/lba2.zip"
       }
     },
@@ -42656,8 +42661,8 @@
         "date_added": "2026-12-06",
         "date_updated": "2026-12-06",
         "md5": "668b3be52c2c2037e56996561825e568",
-        "size": 393400,
         "release_id": "2026-12-06_0106",
+        "size": 393400,
         "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-06_0106/moviemaster.zip"
       }
     },
@@ -50156,8 +50161,8 @@
         "date_added": "2026-12-06",
         "date_updated": "2026-12-06",
         "md5": "51b14e976cf4004095faa7869518be7a",
-        "size": 4981983,
         "release_id": "2026-12-06_0106",
+        "size": 4981983,
         "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-06_0106/plantsofdeliverance.zip"
       }
     },
@@ -54465,8 +54470,8 @@
         "date_added": "2026-12-06",
         "date_updated": "2026-12-06",
         "md5": "c89e79e7de31f1141b2b4330d55148f7",
-        "size": 6738280,
         "release_id": "2026-12-06_0106",
+        "size": 6738280,
         "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-06_0106/retrocityrampagedx.zip"
       }
     },
@@ -57354,8 +57359,8 @@
         "date_added": "2026-12-06",
         "date_updated": "2026-12-06",
         "md5": "4a85bb422b6cbe09c71c010fec085f32",
-        "size": 56858938,
         "release_id": "2026-12-06_0106",
+        "size": 56858938,
         "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-06_0106/searchrescue2.zip"
       }
     },
@@ -58864,55 +58869,6 @@
         "release_id": "2026-09-18_0145",
         "size": 13749538,
         "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-09-18_0145/simutrans.zip"
-      }
-    },
-    "sinandpunishment.zip": {
-      "version": 4,
-      "name": "sinandpunishment.zip",
-      "items": [
-        "Sin and Punishment.sh",
-        "sinandpunishment"
-      ],
-      "items_opt": null,
-      "attr": {
-        "title": "Sin and Punishment",
-        "porter": [
-          "SerPbone"
-        ],
-        "desc": "Native static recompilation of Treasure's Nintendo 64 rail shooter Sin and Punishment featuring a custom OpenGL ES 3.0 renderer, widescreen support, and dedicated stickless and twin-stick handheld controls.",
-        "desc_md": null,
-        "inst": "Copy your legally obtained Sin and Punishment Nintendo 64 ROM (.z64, .n64, or .v64) into ports/sinandpunishment/roms/ before launching. Optional translation patches (.bps, .ups, .ips, .xdelta) placed in roms/ will be applied automatically on first boot.",
-        "inst_md": null,
-        "genres": [
-          "action",
-          "arcade"
-        ],
-        "image": {
-          "screenshot": "screenshot.png",
-          "covers": [
-            "cover.png"
-          ],
-          "thumbnail": null,
-          "video": null
-        },
-        "rtr": false,
-        "exp": false,
-        "runtime": [],
-        "store": [],
-        "availability": "paid",
-        "reqs": [],
-        "arch": [
-          "aarch64"
-        ],
-        "min_glibc": "2.30"
-      },
-      "source": {
-        "date_added": "2026-12-06",
-        "date_updated": "2026-12-06",
-        "md5": "eb4ae6d6da6c3d0ced4a7d6e1faa5808",
-        "size": 4365600,
-        "release_id": "2026-12-06_0106",
-        "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-06_0106/sinandpunishment.zip"
       }
     },
     "singoubreaka.zip": {
@@ -76381,9 +76337,9 @@
   "utils": {
     "gameinfo.zip": {
       "name": "gameinfo.zip",
-      "md5": "60b3d6b556ea6454922eeef856a8c9a4",
-      "size": 185861451,
-      "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-06_0106/gameinfo.zip"
+      "md5": "a2ea0fde021d224b06ab89b2f91d79f8",
+      "size": 185674063,
+      "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-08_0036/gameinfo.zip"
     },
     "images.000.zip": {
       "name": "images.000.zip",
@@ -78007,9 +77963,9 @@
     },
     "images.015.zip": {
       "name": "images.015.zip",
-      "md5": "0e8ba0256453fc70efabe2a78ac2da0f",
-      "size": 1984551,
-      "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-06_0106/images.015.zip",
+      "md5": "2acc926a23b26800ff94fa8855f6db83",
+      "size": 1890314,
+      "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-08_0036/images.015.zip",
       "images": [
         "0rbe.screenshot.png",
         "airlinetycoon.screenshot.jpg",
@@ -78041,7 +77997,6 @@
         "rez.screenshot.png",
         "searchrescue2.screenshot.jpg",
         "shmupacabra.screenshot.jpg",
-        "sinandpunishment.screenshot.png",
         "stacktris.screenshot.png",
         "streetsofrage4.screenshot.png",
         "teeworlds.screenshot.png",
@@ -78052,9 +78007,9 @@
     },
     "images.zip": {
       "name": "images.zip",
-      "md5": "d469cc2232be01ccb52c71dc891cb080",
-      "size": 99075684,
-      "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-06_0106/images.zip"
+      "md5": "7064e522960f32c50b0db87502ef1b29",
+      "size": 98981447,
+      "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-08_0036/images.zip"
     },
     "ags_3.6.squashfs": {
       "name": "Adventure Game Studio 3.6",
