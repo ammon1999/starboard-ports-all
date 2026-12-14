@@ -2314,8 +2314,8 @@
         "date_added": "2026-12-12",
         "date_updated": "2026-12-12",
         "md5": "4d3471049d7a92a0dca8c3ddc857d5ea",
-        "size": 6685335,
         "release_id": "2026-12-12_2107",
+        "size": 6685335,
         "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-12_2107/altosadventure.zip"
       }
     },
@@ -6319,8 +6319,8 @@
         "date_added": "2026-12-12",
         "date_updated": "2026-12-12",
         "md5": "e852b4a21f50a22bd69ca802dd40ffc7",
-        "size": 1474986,
         "release_id": "2026-12-12_2107",
+        "size": 1474986,
         "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-12_2107/blackmoonprophecyremake.zip"
       }
     },
@@ -8695,8 +8695,8 @@
         "date_added": "2026-12-12",
         "date_updated": "2026-12-12",
         "md5": "761dafd30e5a78bd0242bfc9b9b07b06",
-        "size": 58671138,
         "release_id": "2026-12-12_2107",
+        "size": 58671138,
         "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-12_2107/broforce.zip"
       }
     },
@@ -15559,8 +15559,8 @@
         "date_added": "2026-12-12",
         "date_updated": "2026-12-12",
         "md5": "97ad6ac5b8d86832c4d376fe8cbca410",
-        "size": 1606468,
         "release_id": "2026-12-12_2107",
+        "size": 1606468,
         "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-12_2107/dtrk.zip"
       }
     },
@@ -21907,8 +21907,8 @@
         "date_added": "2026-12-12",
         "date_updated": "2026-12-12",
         "md5": "bbfca59ec463749e42d6af2c814868b0",
-        "size": 2693073,
         "release_id": "2026-12-12_2107",
+        "size": 2693073,
         "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-12_2107/epiphany.zip"
       }
     },
@@ -25785,35 +25785,39 @@
         "porter": [
           "Cebion"
         ],
-        "desc": "Dink Smallwood is an adventure/role-playing game, similar to classic Zelda, made by RTsoft. Besides twisted humor, it includes the actual game editor, allowing players to create hundreds of new adventures called Dink Modules or D-Mods for short.",
+        "desc": "Dink Smallwood is a humorous action RPG by RTsoft. Explore a fantasy world as an unlikely hero or play community-made Dink Modules (D-Mods).",
         "desc_md": null,
-        "inst": "Choose dink from the launcher for the base games.\nFor DMODS download the mod from https://www.dinknetwork.com/files/category_dmod/\n\nExtract the .dmod file and copy the extracted folder into the freedink folder",
-        "inst_md": "Choose dink from the launcher for the base games.\nFor DMODS download the mod from the [Website](https://www.dinknetwork.com/files/category_dmod/)\n\nExtract the .dmod file and copy the extracted folder into the freedink folder",
+        "inst": "Ready to run. Choose dink in MiniFE for the base game. Download D-Mods from https://www.dinknetwork.com/files/category_dmod/, extract the .dmod archive, and copy its folder into ports/freedink/.",
+        "inst_md": null,
         "genres": [
           "rpg"
         ],
         "image": {
           "screenshot": "screenshot.png",
-          "covers": [],
+          "covers": [
+            "cover.png"
+          ],
           "thumbnail": null,
           "video": null
         },
         "rtr": true,
         "exp": false,
         "runtime": [],
+        "store": [],
+        "availability": "full",
         "reqs": [],
         "arch": [
           "aarch64"
         ],
-        "min_glibc": ""
+        "min_glibc": "2.34"
       },
       "source": {
         "date_added": "2024-09-10",
-        "date_updated": "2024-09-11",
-        "md5": "90df775ed916ba9ef092b8cf1f87a3bc",
-        "release_id": "2024-09-11_1523",
-        "size": 63258104,
-        "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2024-09-11_1523/freedink.zip"
+        "date_updated": "2026-12-13",
+        "md5": "5cad118026b494c27dd0fa9c702720ad",
+        "release_id": "2026-12-13_2238",
+        "size": 38755232,
+        "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-13_2238/freedink.zip"
       }
     },
     "freedom.planet.zip": {
@@ -27834,11 +27838,11 @@
       },
       "source": {
         "date_added": "2024-10-30",
-        "date_updated": "2024-10-30",
-        "md5": "0e96cccffd8aa04431cf9ff65d7868fb",
-        "release_id": "2024-10-30_1349",
-        "size": 1644875,
-        "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2024-10-30_1349/goldminer.zip"
+        "date_updated": "2026-12-13",
+        "md5": "0f7c2189a201315c4db0760754a35bed",
+        "release_id": "2026-12-13_2238",
+        "size": 1686437,
+        "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-13_2238/goldminer.zip"
       }
     },
     "goldenhornet.zip": {
@@ -28797,6 +28801,66 @@
         "release_id": "2024-07-18_2225",
         "size": 12310756,
         "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2024-07-18_2225/grimstorm.zip"
+      }
+    },
+    "gris.zip": {
+      "version": 4,
+      "name": "gris.zip",
+      "items": [
+        "GRIS.sh",
+        "gris"
+      ],
+      "items_opt": null,
+      "attr": {
+        "title": "GRIS",
+        "porter": [
+          "Knifethrower"
+        ],
+        "desc": "A wordless journey through a watercolor world: GRIS walks, sings and regains the colors of her grief in this hand-painted platformer.",
+        "desc_md": null,
+        "inst": "Put the macOS version of GRIS into ports/gris/gamedata/: GOG's installer (gris_enUS_1_03_28061.pkg) or Steam's GRIS.app (Steam installs it only on a Mac; elsewhere open steam://open/console, run download_depot 683320 683323 8568589837533229382 and copy the GRIS.app it saves in steamapps/content/app_683320/depot_683323/). The first launch converts the game on the handheld: about 40 minutes, once, with about 5 GB free on the card besides the game. No Wi-Fi needed. The game then takes 1.1 GB.",
+        "inst_md": null,
+        "genres": [
+          "platformer",
+          "adventure"
+        ],
+        "image": {
+          "screenshot": "screenshot.png",
+          "covers": [
+            "cover.png"
+          ],
+          "thumbnail": null,
+          "video": null
+        },
+        "rtr": false,
+        "exp": false,
+        "runtime": [],
+        "store": [
+          {
+            "name": "GOG",
+            "gameurl": "https://www.gog.com/game/gris",
+            "developerurl": "https://nomada.studio/"
+          },
+          {
+            "name": "Steam",
+            "gameurl": "https://store.steampowered.com/app/683320/GRIS/",
+            "developerurl": "https://nomada.studio/"
+          }
+        ],
+        "availability": "paid",
+        "reqs": [],
+        "arch": [
+          "aarch64"
+        ],
+        "min_glibc": "2.30"
+      },
+      "source": {
+        "date_added": "2026-12-13",
+        "date_updated": "2026-12-13",
+        "md5": "4769f745a6b34e75775e771b5a705c43",
+        "size": 46867845,
+        "release_id": "2026-12-13_2238",
+        "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-13_2238/gris.zip"
       }
     },
     "grizzland.zip": {
@@ -45697,8 +45761,8 @@
         "date_added": "2026-12-12",
         "date_updated": "2026-12-12",
         "md5": "c2d2af4fdc0f5bf97c62af63eb5c8c0d",
-        "size": 11319766,
         "release_id": "2026-12-12_2107",
+        "size": 11319766,
         "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-12_2107/o21.zip"
       }
     },
@@ -63654,8 +63718,8 @@
         "date_added": "2026-12-12",
         "date_updated": "2026-12-12",
         "md5": "88a14e9089ebf572c2205354d93ee7ce",
-        "size": 7544386,
         "release_id": "2026-12-12_2107",
+        "size": 7544386,
         "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-12_2107/stringrolled.zip"
       }
     },
@@ -76690,8 +76754,8 @@
         "date_added": "2026-12-12",
         "date_updated": "2026-12-12",
         "md5": "6a3385c27bf3f37946925d2371cc61a9",
-        "size": 8341119,
         "release_id": "2026-12-12_2107",
+        "size": 8341119,
         "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-12_2107/zuma.zip"
       }
     },
@@ -76745,9 +76809,9 @@
   "utils": {
     "gameinfo.zip": {
       "name": "gameinfo.zip",
-      "md5": "26a6650597be1582a8add72dd073d50d",
-      "size": 186529268,
-      "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-12_2107/gameinfo.zip"
+      "md5": "6db34756ecf20ffdedb8b953856ad027",
+      "size": 186741524,
+      "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-13_2238/gameinfo.zip"
     },
     "images.000.zip": {
       "name": "images.000.zip",
@@ -77284,9 +77348,9 @@
     },
     "images.005.zip": {
       "name": "images.005.zip",
-      "md5": "6e05c4014879595ca39977b1e0dad6bd",
-      "size": 10573044,
-      "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-07-07_1030/images.005.zip",
+      "md5": "55913fba92d0b5b3377662b823cdd79b",
+      "size": 10517774,
+      "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-13_2238/images.005.zip",
       "images": [
         "abbayedesmorts.screenshot.jpg",
         "afternoonstalker.screenshot.png",
@@ -78371,9 +78435,9 @@
     },
     "images.015.zip": {
       "name": "images.015.zip",
-      "md5": "6648a9a536681c7cdf1e2fff5ce2a389",
-      "size": 2286173,
-      "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-12_2107/images.015.zip",
+      "md5": "2ebb78aec055624f6af5fc1db81ef415",
+      "size": 2378414,
+      "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-13_2238/images.015.zip",
       "images": [
         "0rbe.screenshot.png",
         "airlinetycoon.screenshot.jpg",
@@ -78390,6 +78454,7 @@
         "endsoftheearth2.screenshot.png",
         "epiphany.screenshot.png",
         "ftl.screenshot.png",
+        "gris.screenshot.png",
         "gta2.screenshot.jpg",
         "gunslugs3.screenshot.png",
         "hellocharlotte.screenshot.png",
@@ -78423,9 +78488,9 @@
     },
     "images.zip": {
       "name": "images.zip",
-      "md5": "aad3e2afe588c7226863c7754dea76d8",
-      "size": 99434289,
-      "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-12_2107/images.zip"
+      "md5": "011e19a17534959dcb81b49af41e6bc4",
+      "size": 99471260,
+      "url": "https://github.com/PortsMaster/PortMaster-New/releases/download/2026-12-13_2238/images.zip"
     },
     "ags_3.6.squashfs": {
       "name": "Adventure Game Studio 3.6",
